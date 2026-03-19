@@ -47,7 +47,7 @@ export default function LandingPage() {
           tag="Premium Living"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background="radial-gradient"
+          background={{ variant: "radial-gradient" }}
           buttons={[
             { text: "Explore Services", href: "#features" },
             { text: "Learn More", href: "#about" }
